@@ -41,6 +41,7 @@
 |---|---|---|
 | Detectron2 | Detectron2 is FAIR's next-generation platform for object detection and segmentation. | [Go!](https://github.com/facebookresearch/detectron2) |
 | DevProjex | Turns a codebase into token-efficient context for LLMs and coding agents, with secrets masked: desktop app, CLI, TUI, and MCP server. A Repomix alternative that uses up to 40% fewer tokens. | [Go!](https://github.com/Avazbek22/DevProjex) |
+| Health Vietnam | Open-source (CC BY 4.0) 15-language health directory paired with 5 installable clinical/nutrition SKILL.md agent skills, zero-auth Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`), and 41 free clinical calculators. | [Go!](https://github.com/healthvietnam/healthvietnam.com) |
 | TensorFlow | TensorFlow is a free and open-source software library for dataflow and differentiable programming across a range of tasks. | [Go!](https://www.tensorflow.org/) |
 
 ### Mobile Development
